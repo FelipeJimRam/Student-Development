@@ -41,10 +41,10 @@ Opción A - Desde la consola / terminal (Windows, Linux o macOS):
  3) Ejecutar el script principal:
 
     Windows (CMD / PowerShell):
-      python sistema_noticias.py
+      python "Patrones de Comportamiento en Noticiero.py"
 
     Linux / macOS:
-      python3 sistema_noticias.py
+      python3 "Patrones de Comportamiento en Noticiero.py"
 
 Opción B - Desde un IDE (VS Code, PyCharm o IDLE):
  1) Abrir la carpeta del proyecto en el editor.
